@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "engagement_name": "",
+    "client": "",
+    "supplier": "",
+    "type": "fixed_price",
+    "version": "0.1",
+    "status": "draft",
+    "currency": "",
+    "currency_symbol": "",
+    "tax_label": "VAT",
+    "tax_rate": null,
+    "years": 0,
+    "rounding": "half",
+    "start_basis": "relative",
+    "duration": "",
+    "payment_terms": "",
+    "indexation": "",
+    "milestones_apply_to": "build",
+    "cap": null,
+    "start_date": "",
+    "recurring_label": ""
+  },
+  "client_context": {
+    "background": "",
+    "objectives": [],
+    "budget_stated": null,
+    "budget_source": ""
+  },
+  "scope": {
+    "in": [],
+    "out": []
+  },
+  "users": [],
+  "roles": [
+    {
+      "id": "PM",
+      "title": "",
+      "seniority": "",
+      "location": "",
+      "sell_rate": null,
+      "cost_rate": null,
+      "rate_source": "",
+      "rate_checked_on": ""
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "D1",
+      "name": "",
+      "description": "",
+      "format": "",
+      "acceptance_criteria": [],
+      "refs": []
+    }
+  ],
+  "approach": "",
+  "workstreams": [
+    {
+      "id": "WS1",
+      "name": "Mobilisation",
+      "timing": "",
+      "tasks": [
+        {
+          "id": "T01",
+          "name": "",
+          "deliverable": "D1",
+          "role": "PM",
+          "optimistic": null,
+          "likely": null,
+          "pessimistic": null,
+          "basis": "",
+          "refs": []
+        }
+      ]
+    }
+  ],
+  "overheads": [],
+  "contingency": {
+    "method": "none",
+    "percent": null,
+    "z": null,
+    "reason": ""
+  },
+  "non_labour": [],
+  "support": [],
+  "price_options": [],
+  "scenarios": [],
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "",
+      "timing": "",
+      "percent": null,
+      "acceptance": ""
+    }
+  ],
+  "responsibilities": [],
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "",
+      "owner": "",
+      "impact_if_wrong": ""
+    }
+  ],
+  "dependencies": [],
+  "exclusions": [],
+  "risks": [],
+  "acceptance_process": "",
+  "governance": [],
+  "change_control": "",
+  "service_levels": [],
+  "exit": [],
+  "terms_to_agree": [],
+  "open_items": [],
+  "approvals": [
+    {
+      "name": "",
+      "role": "",
+      "status": "pending"
+    }
+  ],
+  "internal_notes": "",
+  "type_terms": {}
+}

@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "engagement_name": "Customer Insights Platform (EXAMPLE)",
+    "client": "Example Retail Ltd (fictional)",
+    "supplier": "Example Consulting Ltd (fictional)",
+    "type": "fixed_price",
+    "version": "0.1",
+    "status": "draft",
+    "currency": "GBP",
+    "currency_symbol": "£",
+    "tax_label": "VAT",
+    "tax_rate": 20,
+    "years": 2,
+    "rounding": "half",
+    "start_basis": "relative",
+    "duration": "14 weeks build, then two years of support",
+    "payment_terms": "Invoiced on milestone acceptance; payable within 30 days",
+    "indexation": "Prices fixed for the term",
+    "milestones_apply_to": "build"
+  },
+  "client_context": {
+    "background": "Example Retail has customer data in several systems and no single view of repeat purchasing. Marketing builds lists by hand each month.",
+    "objectives": [
+      "One trusted customer view across online and store sales",
+      "Self-service reporting for marketing"
+    ],
+    "budget_stated": 380000,
+    "budget_source": "EXAMPLE: client brief section 2 (fictional)"
+  },
+  "scope": {
+    "in": [
+      "Data pipelines from three source systems",
+      "A customer data model",
+      "Five dashboards",
+      "Two years of working-hours support"
+    ],
+    "out": [
+      "Campaign execution tools",
+      "Changes to source systems",
+      "Data cleansing at source"
+    ]
+  },
+  "users": [
+    "Marketing analysts",
+    "Store operations managers"
+  ],
+  "roles": [
+    {
+      "id": "PM",
+      "title": "Project Manager",
+      "seniority": "Senior",
+      "location": "Onshore",
+      "sell_rate": 700,
+      "cost_rate": 455,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "AR",
+      "title": "Solution Architect",
+      "seniority": "Principal",
+      "location": "Onshore",
+      "sell_rate": 850,
+      "cost_rate": 560,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "DE",
+      "title": "Data Engineer",
+      "seniority": "Mid",
+      "location": "Onshore",
+      "sell_rate": 560,
+      "cost_rate": 350,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "BI",
+      "title": "Reporting Developer",
+      "seniority": "Mid",
+      "location": "Onshore",
+      "sell_rate": 520,
+      "cost_rate": 330,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "QA",
+      "title": "Tester",
+      "seniority": "Mid",
+      "location": "Onshore",
+      "sell_rate": 450,
+      "cost_rate": 280,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "SUP",
+      "title": "Support Engineer",
+      "seniority": "Mid",
+      "location": "Onshore",
+      "sell_rate": 420,
+      "cost_rate": 270,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    },
+    {
+      "id": "SUPO",
+      "title": "Support Engineer (offshore)",
+      "seniority": "Mid",
+      "location": "Offshore",
+      "sell_rate": 260,
+      "cost_rate": 150,
+      "rate_source": "EXAMPLE rate card (fictional)",
+      "rate_checked_on": "2026-12-04"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "D1",
+      "name": "Design pack",
+      "description": "Solution design, data model and delivery plan.",
+      "format": "Documents and diagrams",
+      "acceptance_criteria": [
+        "Reviewed and signed off by the client's data lead",
+        "Covers all three sources and security design"
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Data pipelines",
+      "description": "Daily loads from the three source systems into the platform.",
+      "format": "Deployed code and run book",
+      "acceptance_criteria": [
+        "Daily load completes by 06:00 for five consecutive days",
+        "Row counts reconcile with sources within the agreed tolerance"
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "Dashboards",
+      "description": "Five dashboards for marketing and store operations.",
+      "format": "Published reports",
+      "acceptance_criteria": [
+        "Each dashboard passes the agreed test script",
+        "Figures reconcile with source reports"
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "Go-live and handover",
+      "description": "Production release, training and two weeks of hypercare.",
+      "format": "Release, training sessions and handover notes",
+      "acceptance_criteria": [
+        "No open severity 1 or 2 defects",
+        "Training delivered to nominated users"
+      ]
+    }
+  ],
+  "approach": "Short iterations with a demonstration every two weeks. Design first, then pipelines and dashboards in parallel, then test, release and handover.",
+  "workstreams": [
+    {
+      "id": "WS1",
+      "name": "Mobilise and design",
+      "timing": "weeks 1 to 3",
+      "tasks": [
+        {
+          "id": "T01",
+          "name": "Discovery workshops and design pack",
+          "deliverable": "D1",
+          "role": "AR",
+          "optimistic": 8,
+          "likely": 10,
+          "pessimistic": 15,
+          "basis": "Three workshops plus write-up; three sources to analyse"
+        },
+        {
+          "id": "T02",
+          "name": "Delivery set-up and planning",
+          "deliverable": "D1",
+          "role": "PM",
+          "optimistic": 3,
+          "likely": 4,
+          "pessimistic": 6,
+          "basis": "Plan, risk log, access requests"
+        }
+      ]
+    },
+    {
+      "id": "WS2",
+      "name": "Build data",
+      "timing": "weeks 4 to 9",
+      "tasks": [
+        {
+          "id": "T03",
+          "name": "Source pipelines and monitoring",
+          "deliverable": "D2",
+          "role": "DE",
+          "optimistic": 24,
+          "likely": 30,
+          "pessimistic": 45,
+          "basis": "Three sources x 8 to 15 days including error handling"
+        },
+        {
+          "id": "T04",
+          "name": "Customer data model",
+          "deliverable": "D2",
+          "role": "DE",
+          "optimistic": 10,
+          "likely": 14,
+          "pessimistic": 20,
+          "basis": "One conformed customer entity plus sales facts"
+        },
+        {
+          "id": "T05",
+          "name": "Security, access roles and data protection controls",
+          "deliverable": "D2",
+          "role": "AR",
+          "optimistic": 3,
+          "likely": 5,
+          "pessimistic": 8,
+          "basis": "Role model and review"
+        }
+      ]
+    },
+    {
+      "id": "WS3",
+      "name": "Build reporting",
+      "timing": "weeks 6 to 11",
+      "tasks": [
+        {
+          "id": "T06",
+          "name": "Five dashboards",
+          "deliverable": "D3",
+          "role": "BI",
+          "optimistic": 20,
+          "likely": 26,
+          "pessimistic": 38,
+          "basis": "Five dashboards x 4 to 8 days"
+        }
+      ]
+    },
+    {
+      "id": "WS4",
+      "name": "Test, release and handover",
+      "timing": "weeks 10 to 14",
+      "tasks": [
+        {
+          "id": "T07",
+          "name": "System and acceptance testing support",
+          "deliverable": "D4",
+          "role": "QA",
+          "optimistic": 12,
+          "likely": 15,
+          "pessimistic": 22,
+          "basis": "Test scripts, runs and retest"
+        },
+        {
+          "id": "T08",
+          "name": "Release, training, handover and hypercare",
+          "deliverable": "D4",
+          "role": "DE",
+          "optimistic": 8,
+          "likely": 10,
+          "pessimistic": 14,
+          "basis": "Release, two training sessions, two weeks of hypercare"
+        }
+      ]
+    }
+  ],
+  "overheads": [
+    {
+      "name": "Project management through the build",
+      "percent": 10,
+      "role": "PM"
+    }
+  ],
+  "contingency": {
+    "method": "pert_sd",
+    "z": 1.04,
+    "reason": "Statistical buffer on the three-point spread (about 85 percent confidence)"
+  },
+  "non_labour": [
+    {
+      "id": "N1",
+      "name": "Cloud platform, production and test",
+      "category": "cloud",
+      "amount": 1800,
+      "frequency": "monthly",
+      "years": [
+        0,
+        1,
+        2
+      ],
+      "year_fraction": {
+        "0": 0.25
+      },
+      "source": "EXAMPLE figure; replace with a saved pricing calculator link",
+      "checked_on": "2026-12-04",
+      "pass_through": true,
+      "basis": "Production and one test environment; 3 months of build in year 0"
+    },
+    {
+      "id": "N2",
+      "name": "Reporting licences",
+      "category": "licence",
+      "amount": 2400,
+      "frequency": "annual",
+      "years": [
+        1,
+        2
+      ],
+      "source": "EXAMPLE figure; replace with the vendor price page",
+      "checked_on": "2026-12-04",
+      "basis": "20 named users"
+    }
+  ],
+  "support": [
+    {
+      "id": "S1",
+      "name": "Working-hours support",
+      "role": "SUP",
+      "hours_per_day": 8,
+      "days_per_year": 253,
+      "shift_hours": 8,
+      "people_per_shift": 1,
+      "years": [
+        1,
+        2
+      ],
+      "extra": [
+        {
+          "name": "Service review and reporting",
+          "role": "PM",
+          "days_per_year": 12
+        }
+      ]
+    }
+  ],
+  "price_options": [
+    {
+      "id": "O1",
+      "name": "Two further dashboards",
+      "amount": 7200,
+      "basis": "EXAMPLE: about 12 developer days plus testing"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SC1",
+      "name": "Offshore support",
+      "role_map": {
+        "SUP": "SUPO"
+      },
+      "notes": "Needs client approval for offshore access to data",
+      "show_in_sow": true
+    },
+    {
+      "id": "SC2",
+      "name": "Leaner build (no contingency)",
+      "contingency_percent": 0,
+      "notes": "Removes the buffer: higher delivery risk"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "Design accepted",
+      "timing": "week 3",
+      "percent": 20,
+      "acceptance": "D1 signed off"
+    },
+    {
+      "id": "M2",
+      "name": "Pipelines and dashboards accepted",
+      "timing": "week 11",
+      "percent": 50,
+      "acceptance": "D2 and D3 acceptance criteria met"
+    },
+    {
+      "id": "M3",
+      "name": "Go-live and handover",
+      "timing": "week 14",
+      "percent": 30,
+      "acceptance": "D4 acceptance criteria met"
+    }
+  ],
+  "responsibilities": [
+    "Client names a data lead who can approve within five working days",
+    "Client provides read access to the three source systems by week 2"
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "The three source systems offer a daily extract or API",
+      "owner": "client",
+      "impact_if_wrong": "Extra pipeline effort, raised as a change"
+    },
+    {
+      "id": "A2",
+      "text": "Test data is available without personal data masking work",
+      "owner": "client",
+      "impact_if_wrong": "Masking effort added"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "DP1",
+      "text": "Cloud subscription and access",
+      "owner": "client",
+      "needed_by": "week 2"
+    }
+  ],
+  "exclusions": [
+    "Source system changes",
+    "Out-of-hours support",
+    "Data cleansing at source"
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "text": "Source data quality is worse than described",
+      "likelihood": "Medium",
+      "impact": "High",
+      "mitigation": "Profile data in week 1; agree fix or change",
+      "owner": "supplier",
+      "share": true
+    }
+  ],
+  "acceptance_process": "The client has five working days to accept or reject each deliverable against its criteria, with reasons.",
+  "governance": [
+    "Weekly delivery call",
+    "Fortnightly demonstration",
+    "Monthly service review during support"
+  ],
+  "change_control": "Changes are raised in writing, estimated within five working days, and start only after written approval.",
+  "service_levels": [
+    {
+      "severity": "1",
+      "meaning": "Platform unavailable or wrong figures published",
+      "response": "1 working hour",
+      "resolution": "8 working hours workaround"
+    },
+    {
+      "severity": "2",
+      "meaning": "Major function degraded",
+      "response": "4 working hours",
+      "resolution": "3 working days"
+    }
+  ],
+  "exit": [
+    "Handover of code, documentation and run book at the end of support",
+    "Client data deleted from supplier systems within 30 days of exit, with confirmation"
+  ],
+  "terms_to_agree": [
+    "Intellectual property in code and models",
+    "Data processing terms",
+    "Liability cap"
+  ],
+  "open_items": [
+    "Confirm cloud and licence prices from the vendors"
+  ],
+  "approvals": [
+    {
+      "name": "",
+      "role": "Delivery director",
+      "status": "pending"
+    }
+  ],
+  "internal_notes": "EXAMPLE ONLY. All names, rates and prices are fictional."
+}
